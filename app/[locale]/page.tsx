@@ -7,11 +7,27 @@ import AboutSection from "@/components/sections/home/about-section";
 export default function HomePage() {
   return (
     <main className="overflow-x-hidden bg-[#06131d]">
-      <HeroSection />
-      <FeaturedProductsSection />
-      <BrandValuesSection />
-      <StillWaterSection />
-      <AboutSection />
+      
+      <section>
+        <HeroSection />
+      </section>
+
+      <section>
+        <FeaturedProductsSection />
+      </section>
+
+      <section>
+        <BrandValuesSection />
+      </section>
+
+      <section>
+        <StillWaterSection />
+      </section>
+
+      <section>
+        <AboutSection />
+      </section>
+
     </main>
   );
 }
